@@ -3,8 +3,7 @@ layout: project
 title: Truss Design
 description: Optimizing Weight of a Truss
 technologies:
-  - SolidWorks
-  - Machining
+  - Statics and Mechanics of Solids
 featured: false   # change to true to always show this project on your home page
 image: /assets/images/truss.jpg
 imagealt: Illustration of a boxy, faceted spacecraft with glowing blue thrusters and portholes, drifting past two moons
