@@ -14,7 +14,7 @@ name                     : "Zach Leader"
 description              : "Mechanical engineering student at Cornell.  I enjoy mechanical design and all things aerospace."
 # Theme and Style
 theme: jekyll-theme-minimal
-color_scheme: light # light/default, dark, aqua, or desert
+color_scheme: dark # light/default, dark, aqua, or desert
 
 sass:
   style: compressed
