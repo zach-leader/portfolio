@@ -12,5 +12,5 @@ imagealt: Illustration of a boxy, faceted spacecraft with glowing blue thrusters
 
 In designing the 
 
-![Dimensioned truss drawing](/assets/images/excel.png)
+![Dimensioned truss drawing](![/assets/images/excel.png](https://zach-leader.github.io/portfolio/assets/images/excel.png))
 
