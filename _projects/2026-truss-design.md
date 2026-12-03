@@ -14,5 +14,6 @@ In designing the
 
 ![Dimensioned truss drawing](![/assets/images/excel.png](https://zach-leader.github.io/portfolio/assets/images/excel.png))
 
-[Download the truss design spreadsheet](/assets/files/Truss.xlsx)
+[Download the truss design spreadsheet](https://zach-leader.github.io/portfolio/assets/files/Truss.xlsx)
+
 
