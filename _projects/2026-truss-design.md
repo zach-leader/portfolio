@@ -1,7 +1,7 @@
 ---
 layout: project
 title: Truss Design
-description: Optimizing Weight of a Truss
+description: Optimizing the Design of a Truss by Minimizing Weight
 technologies:
   - Statics and Mechanics of Solids
 featured: false   # change to true to always show this project on your home page
@@ -28,8 +28,10 @@ I made the spreadsheet such that it would be clear what the governing factor for
 
 ![Dimensioned truss drawing](https://zach-leader.github.io/portfolio/assets/images/excel.png)
 
-The data makes it clear that the greater the height of the truss, the less material needed to satisfy the objectives. It is also evident that aluminum always produced a truss with a lower mass compared to steel and titanium, as its low density made up for its greater cross-sectional area. Finally Bridge 2's design of 3m long panels as opposed to Bridge 1's 2m long panels always resulted in a more optimal design. Therefore, the most optimal truss configuration was Bridge 2's design at a height of 3m and made of aluminum.
+The data makes it clear that the greater the height of the truss, the less material needed to satisfy the objectives. It is also evident that aluminum always produced a truss with a lower mass compared to steel and titanium, as its low density made up for its greater cross-sectional area. Finally Bridge 2's design of 3m long panels as opposed to Bridge 1's 2m long panels always resulted in a more optimal design. Therefore, the most optimal truss configuration was Bridge 2's design at a height of 3m and made of aluminum. This design resulted in a total weight of 26.1 kg and is achieved by a cross-sectional area of 106mm².
 
-Future iterations that include composite trusses and members with varying cross-sectional area could be tested.
+Although the cross-sectional geometry doesn't affect any variables in this bridge since we're assuming idealized members and not accounting for buckling, the specific cross-section doesn't matter. However, a hollow tube would be optimal because it would push material away from the middle, creating a high moment of inertia, and thus resisting buckling.
+
+Future iterations that include composite trusses and members with varying cross-sectional area could be tested. Members experiencing larger forces could be given larger cross-sectional areas, while members experiencing smaller forces could use less material. This would allow the design to better distribute material according to structural demands, potentially reducing weight while maintaining the required factor of safety and deflection limits.
 
 
