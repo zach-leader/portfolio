@@ -15,7 +15,7 @@ I then brainstormed different truss configurations and the parameters I would be
 
 Cross-sectional area was the crux for the design. It shows up in both the truss-deflection unit load method as well as FOS, where uniaxial stress is equal to F/A. Therefore I wanted to minimize this area while still conforming to the two goals, as this would result in a bridge that meets the desired outcomes with the least amount of material.
 
-I went on to draw FBDs for two of my four initial bridge designs. I solved for all reaction forces and internal forces symbolically, so that iterations of the bridge would use the right parameters without me having to repeat tedious calculations. After determining these equations by hand, I used them in my [excel spreadsheet](https://zach-leader.github.io/portfolio/assets/files/Truss.xlsx) (open in desktop to see formatting better). Now the FOS could easily be calculated with all internal forces being known.
+I went on to draw FBDs for two of my four initial bridge designs. I solved for all reaction forces and internal forces symbolically, so that iterations of the bridge would use the right parameters without me having to repeat tedious calculations. After determining these equations by hand, I used them in my [excel spreadsheet](https://zach-leader.github.io/portfolio/assets/files/Truss.xlsx) (open in desktop to see formatting better). Now the FOS could easily be calculated with all internal forces being known. The same procedure was repeated with the deflection, where unit load forces were computed symbolically.
 
 <video src="https://zach-leader.github.io/portfolio/assets/files/bridge-heights.mp4" controls width="100%"></video>
 
