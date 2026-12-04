@@ -11,7 +11,7 @@ title                    : "Zach Leader"
 name                     : "Zach Leader"
 # One line about you. It appears under your name on the home page, and it is
 # what search engines and messaging apps show when someone shares your link.
-description              : "Mechanical engineering student at Cornell.  I enjoy mechanical design and all things aerospace."
+description              : "Mechanical and Aerospace engineering student at Cornell."
 # Theme and Style
 theme: jekyll-theme-minimal
 color_scheme: dark # light/default, dark, aqua, or desert
