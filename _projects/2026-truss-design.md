@@ -20,6 +20,8 @@ Cross-sectional area was the crux of the design. It shows up in both the truss-d
 
 I went on to draw FBDs for two of my initial bridge designs. I solved for all reaction forces and internal forces symbolically, so that iterations of the bridge would use the right parameters without me having to repeat tedious calculations. 
 
+<iframe src="https://zach-leader.github.io/portfolio/assets/files/Bridge-1-Calculations.pdf" width="100%" height="800"></iframe>
+
 [View the full calculations for Bridge 1 (PDF)](https://zach-leader.github.io/portfolio/assets/files/Bridge-1-Calculations.pdf)
 
 After determining these equations by hand, I used them in my [excel spreadsheet](https://zach-leader.github.io/portfolio/assets/files/Truss.xlsx) (open in desktop to see formatting better). Now the FOS could easily be calculated with all internal forces being known. The same procedure was repeated with the deflection, where unit load forces were computed symbolically.
