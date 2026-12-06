@@ -35,9 +35,9 @@ After determining these equations by hand, I used them in my [excel spreadsheet]
 
 I made the spreadsheet such that it would be clear what the governing factor for the design was (the stress or deflection) and with what minimum mass of truss these requirements would be satisfied. My findings are below:
 
-![Spreadsheet comparing truss mass and factor of safety by material, height, and design](https://zach-leader.github.io/portfolio/assets/images/excel.png)
+![Spreadsheet comparing truss mass for different truss designs](https://zach-leader.github.io/portfolio/assets/images/excel.png)
 
-The data makes it clear that the greater the height of the truss, the less mass needed to satisfy the objectives. It is also evident that aluminum always produced a truss with a lower mass compared to steel and titanium, as its low density made up for its greater cross-sectional area. Finally Bridge 2's design of 3m long panels as opposed to Bridge 1's 2m long panels always resulted in a more optimal design. Therefore, the most optimal truss configuration was Bridge 2's design at a height of 3m and made of aluminum. This design resulted in a total weight of 26.1 kg and is achieved by a cross-sectional area of 106mm².
+The data makes it clear that the greater the height of the truss, the less mass needed to satisfy the objectives. It is also evident that aluminum always produced a truss with a lower mass compared to steel and titanium, as its low density made up for its greater cross-sectional area. Finally Bridge 2's design of 3m long panels as opposed to Bridge 1's 2m long panels always resulted in a more optimal design. Therefore, the most optimal truss configuration was Bridge 2's design at a height of 3m and made of aluminum. This design resulted in a total weight of 26.1 kg and is achieved by a cross-sectional area of 106mm². This configuration results in a deflection of 24.9 mm and a FOS of 3.74.
 
 ![Final Design](https://zach-leader.github.io/portfolio/assets/images/Final-Design.png)
 <p style="font-size: 0.85em; text-align: center;"><em>Figure 3: Optimal truss geometry.</em></p>
