@@ -11,21 +11,21 @@ permalink: /cv/
 ---
 
 ## Objective
-One or two sentences: what you are studying, and what you are looking for next.
+I am studying Mechanical and Aerospace Engineering and looking for roles where I can assist in the design and development of aerial vehicles.
 
 ---
 
 ## Education
 - **Cornell University**  
   *Bachelor of Science in Mechanical and Aerospace Engineering*  
-  Graduation: Month, Year
+  Graduation: May, 2029
 
 ---
 
 ## Skills
 - **Software:** Autodesk Fusion 360, SolidWorks, ANSYS  
 - **Programming:** Python, MATLAB  
-- **Tools:** 3D Printing, Laser Cutting  
+- **Tools:** 3D Printing, Soldering, Machining  
 
 ---
 
