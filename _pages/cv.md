@@ -5,7 +5,7 @@ permalink: /cv/
 ---
 # Curriculum Vitae
 
-[Download my CV](https://zach-leader.github.io/portfolio/assets/Zach-Leader-Resume.pdf") in PDF format.
+[Download my CV](https://zach-leader.github.io/portfolio/assets/files/Zach-Leader-Resume.pdf") in PDF format.
 
 
 ---
