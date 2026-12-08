@@ -8,7 +8,6 @@ featured: false   # change to true to always show this project on your home page
 image: /assets/images/ph.jpg
 imagealt: Graph showing the vapor-compression refrigeration cycle
 ---
-
 ## Project Overview
 
 Thermodynamic analysis of a vapor-compression automobile air-conditioning system, evaluating the conversion from R-134a to R-1234yf while maintaining the same cooling capacity and operating temperatures.

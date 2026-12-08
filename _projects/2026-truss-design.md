@@ -8,7 +8,6 @@ featured: false   # change to true to always show this project on your home page
 image: /assets/images/truss.jpg
 imagealt: Truss
 ---
-
 ## Executive Summary
 
 This project designs a lightweight, planar, pin-jointed truss for a 12 m pedestrian bridge that must carry a 30 kN vertical load with a minimum factor of safety (FOS) of 2 and a maximum vertical deflection of 25 mm, while minimizing weight. I compared two truss configurations (2 m and 3 m panel lengths), three materials (high-strength reinforcing steel, titanium alloy, and aluminum alloy 2014-T6), and three truss heights (2, 2.5, and 3 m), using a constant cross-sectional area for all members. Member forces were solved symbolically using the method of joints, and deflection was found with the unit-load method, with both the FOS and deflection checks built into a spreadsheet to find the minimum area that satisfies each requirement. The optimal design is the 3 m panel configuration at a height of 3 m, made of aluminum 2014-T6, with a cross-sectional area of 106 mm² and a total mass of 26.1 kg, governed by deflection. Taller trusses and lower-density materials consistently produced lighter designs. This analysis assumes idealized members and does not check buckling, so the final design would need a larger or hollow section to be built in practice.
