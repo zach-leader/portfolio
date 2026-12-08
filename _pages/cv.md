@@ -1,11 +1,11 @@
 ---
 layout: cv
-title: Resume
+title: CV
 permalink: /cv/
 ---
-# Resume
+# Curriculum Vitae
 
-[Download my Resume](https://zach-leader.github.io/portfolio/assets/files/Zach-Leader-Resume.pdf) in PDF format.
+[Download my CV](https://zach-leader.github.io/portfolio/assets/files/Zach-Leader-Resume.pdf) in PDF format.
 
 
 ---
