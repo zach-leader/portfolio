@@ -29,32 +29,19 @@ I am studying Mechanical and Aerospace Engineering and looking for roles where I
 
 ---
 
-## Projects
-- **Project title**:  
-  *One line about what it was*  
-  - What you did  
-  - What came of it  
-
----
-
 ## Work Experience
-- **Company name, Intern**  
-  Month, Year to Month, Year  
-  - What you worked on  
-  - What came of it  
+- **The Museum of Flight, Aerospace Camp Experience Counselor**  
+  Jun, 2026 to Aug, 2026  
+  - Led and supervised groups of 20 campers in a STEM-focused summer program centered on aviation, aerospace, robotics, 
+  and space  
+  - Assisted in organizing and delivering supplies to the entire camp
 
----
-
-## Achievements & Certifications
-- Certification, issuing organization, year  
+- **Cornell Athletic Student Services, Tutor**  
+  Sep, 2026 to Present 
+  - I help explain challenging concepts in Physics, Chemistry, and Math courses at Cornell
 
 ---
 
 ## Extracurricular Activities
-- Member of a club or project team  
-
----
-
-## References
-Available upon request.
+- Division 1 Track and Cross Country  
 
